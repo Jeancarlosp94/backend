@@ -1,0 +1,58 @@
+# ============================================
+# .dockerignore - BACKEND
+# ============================================
+# Archivos y carpetas que Docker debe IGNORAR
+# al construir la imagen
+# ============================================
+
+# Dependencias (se instalan dentro del contenedor)
+node_modules
+npm-debug.log
+bun.lockb.backup
+
+# Archivos de entorno (contienen secretos)
+.env
+.env.local
+.env.*.local
+.env.development
+.env.production
+
+# Archivos de build
+dist
+build
+*.log
+
+# Git
+.git
+.gitignore
+.gitattributes
+
+# Editor
+.vscode
+.idea
+*.swp
+*.swo
+*~
+
+# Testing
+coverage
+.nyc_output
+*.test.ts
+*.spec.ts
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Documentación
+README.md
+CHANGELOG.md
+docs
+
+# CI/CD
+.github
+.gitlab-ci.yml
+
+# Otros
+*.md
+!README.md
